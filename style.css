@@ -16,3 +16,6 @@
  .touch-controls{justify-content:space-between}.touch-controls button{min-width:44px;min-height:44px}
 }
 @media(hover:hover) and (pointer:fine){.touch-controls{opacity:.7}.touch-controls:hover{opacity:1}}
+
+/* v0.2 mobile and touch refinements */
+.touch-controls{user-select:none;-webkit-user-select:none}.touch-controls button{touch-action:none;min-width:44px;min-height:44px}.canvas-wrap{touch-action:manipulation}.modal-card.wide{max-height:calc(100dvh - 16px);overflow:auto}@media(max-width:650px){.engine-tools{max-height:none}.editor-main{min-width:0}.canvas-wrap canvas{width:100%;height:auto}.network-bar input{min-width:0;flex:1}.modal-card canvas{max-height:44dvh;object-fit:contain}.touch-controls{position:relative;z-index:2}.touch-controls>div{gap:5px}}
